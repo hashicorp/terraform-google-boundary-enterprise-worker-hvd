@@ -182,9 +182,9 @@ Unless deploying a Boundary HCP Worker, you will require a Boundary Enterprise C
 
 Below are links to docs pages related to deployment customizations and day 2 operations of your Boundary Worker instance.
 
-- [Deployment Customizations](https://github.com/hashicorp/terraform-google-boundary-enterprise-worker-hvd/blob/main/docs/deployment-customizations.md)
-- [Upgrading Boundary version](https://github.com/hashicorp/terraform-google-boundary-enterprise-worker-hvd/blob/main/docs/boundary-version-upgrades.md)
-- [Updating/modifying Boundary configuration settings](https://github.com/hashicorp/terraform-google-boundary-enterprise-worker-hvd/blob/main/docs/boundary-config-settings.md)
+- [Deployment Customizations](./docs/deployment-customizations.md)
+- [Upgrading Boundary version](./docs/boundary-version-upgrades.md)
+- [Updating/modifying Boundary configuration settings](./docs/boundary-config-settings.md)
 
 
 ## Module support
